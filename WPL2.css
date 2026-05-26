@@ -1,0 +1,139 @@
+
+:root {
+  --cyan: #00f5ff;
+  --magenta: #ff006e;
+  --yellow: #ffd600;
+  --dark: #020810;
+  --panel: rgba(0, 245, 255, 0.04);
+  --border: rgba(0, 245, 255, 0.18);
+  --glow-c: 0 0 8px #00f5ff, 0 0 20px rgba(0,245,255,0.4);
+  --glow-m: 0 0 8px #ff006e, 0 0 20px rgba(255,0,110,0.4);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--dark);
+  color: var(--cyan);
+  font-family: 'Share Tech Mono', monospace;
+}
+
+/* ✅ STRUCTURE */
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ✅ HERO */
+
+.hero {
+  padding: 60px 40px;
+}
+
+.hero-title {
+  font-family: 'Orbitron';
+  font-size: 3rem;
+  color: var(--cyan);
+  text-shadow: var(--glow-c);
+}
+
+.hero-sub {
+  color: var(--yellow);
+  margin-top: 10px;
+}
+
+.hero-desc {
+  margin-top: 15px;
+  max-width: 600px;
+  line-height: 1.6;
+}
+
+/* ✅ GRID */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+  padding: 40px;
+}
+
+/* ✅ BOXES */
+
+.box {
+  padding: 25px;
+  border: 1px solid var(--border);
+  background: var(--panel);
+  backdrop-filter: blur(10px);
+}
+
+/* ✅ TITLES */
+
+.section-title {
+  margin-bottom: 15px;
+  font-size: 0.85rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--cyan);
+}
+
+/* ✅ TEXT */
+
+.about-panel p {
+  font-size: 0.9rem;
+  color: rgba(255,255,255,0.75);
+  line-height: 1.7;
+}
+
+/* ✅ LIST */
+
+ul {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+
+ul li {
+  margin-bottom: 8px;
+  color: rgba(255,255,255,0.8);
+}
+
+/* ✅ FOOTER */
+
+footer {
+  padding: 20px 40px;
+  border-top: 1px solid var(--border);
+  font-size: 0.7rem;
+  color: rgba(0,245,255,0.4);
+}
+
+/* ✅ RESPONSIVE */
+
+@media (max-width: 768px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 40px 20px;
+  }
+
+  footer {
+    padding: 20px;
+  }
+}
+
+.top-nav {
+      display: flex; gap: 18px; align-items: center;
+      font-size: .78rem; letter-spacing: .18em;
+      text-transform: uppercase;
+    }
+    .top-nav a {
+      color: rgba(0,245,255,0.75);
+      text-decoration: none;
+      transition: color .2s;
+    }
+    .top-nav a:hover { color: var(--cyan); }

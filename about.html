@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ABOUT_ME // PORTFOLIO</title>
+  <title data-i18n="pageTitle">ABOUT_ME // PORTFOLIO</title>
   <link rel="stylesheet" href="about.css" />
   <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Rajdhani:wght@300;500;700&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet" />
 </head>
@@ -14,41 +14,50 @@
   <div class="bg-glow2"></div>
   <div class="container">
     <header>
-      <div class="logo">PORT<span>_</span>FOLIO<span>.EXE</span></div>
-      <div class="sys-status">
-        <span class="dot"></span>
-        ABOUT MODULE // NODE_01
+      <a href="index.html" class="logo">PORT<span>_</span>FOLIO<span>.EXE</span></a>
+      <nav class="top-nav">
+        <a href="index.html">HOME</a>
+        <a href="projects.html">PROJECTS</a>
+        <a href="about.html">ABOUT</a>
+        <a href="skills.html">SKILLS</a>
+        <a href="contact.html">CONTACT</a>
+        <a href="wpl2.html">WPL2</a>
+      </nav>
+      <div class="header-right">
+        <div class="sys-status" data-i18n="sysStatus">
+          <span class="dot"></span>
+          ABOUT MODULE // NODE_01
+        </div>
+        <button id="lang-toggle" class="lang-toggle">EN / NL</button>
       </div>
     </header>
     <section class="hero">
-      <div class="boot-line">&gt;&gt; LOADING PROFILE // USER INTERFACE ACTIVE</div>
-      <div class="hero-eyebrow">// Creative Developer &amp; Systems Builder</div>
+      <div class="boot-line" data-i18n="bootLine">&gt;&gt; LOADING PROFILE // USER INTERFACE ACTIVE</div>
+      <div class="hero-eyebrow" data-i18n="heroEyebrow">// Creative Developer &amp; Systems Builder</div>
       <h1 class="hero-title">
         <span class="glitch" data-text="ABOUT">ABOUT</span><br>
         ME
       </h1>
-      <p class="hero-sub">Digital identity. Design systems. Live connections.</p>
-      <p class="hero-desc">
+      <p class="hero-sub" data-i18n="heroSub">Digital identity. Design systems. Live connections.</p>
+      <p class="hero-desc" data-i18n="heroDesc">
         I craft immersive portfolio experiences with cyberpunk energy, bold typography, and precise interactions.
         Connect with me through socials or drop a message below.
       </p>
     </section>
     <section class="about-grid">
       <div class="about-panel box">
-        <div class="section-title">PROFILE</div>
-        <p>
-          Hello — I’m Kiani. I build visually charged websites that feel futuristic, polished, and user-first.
-          My work blends code, motion, and brand systems with clean information structure.
+        <div class="section-title" data-i18n="profileTitle">PROFILE</div>
+        <p data-i18n="profileParagraph1">
+          I'm Kiani, a graphic designer with two years of focused experience building bold, functional designs that solve real problems. My passion lies at the intersection of aesthetics and user experience—crafting visuals that don't just look good, but guide people through seamless interactions. I believe great design is invisible; it anticipates needs, eliminates friction, and creates moments of delight.
         </p>
-        <p>
-          When I’m not designing interfaces, I’m experimenting with motion, typography, and immersive micro-interactions.
-          Every page is calibrated to feel like an operating system sequence.
+        <p data-i18n="profileParagraph2">
+          Whether it's brand systems, digital interfaces, or immersive visual experiences, I approach every project with precision and creativity. I'm driven by the challenge of translating complex ideas into clean, compelling designs that resonate with audiences. When I'm not designing, you'll find me exploring new tools, studying typography, and pushing the boundaries of what's possible in digital design.
         </p>
-        <div class="section-title">CONNECT</div>
+        <div class="section-title" data-i18n="connectTitle">CONNECT</div>
         <div class="social-links">
           <a href="https://www.instagram.com/" target="_blank" rel="noreferrer" class="social-link instagram">
             <span>📷</span>
-            <span>Instagram</span>
+            <span data-i18n="socialInstagram">Instagram</span>
           </a>
           <a href="https://www.tiktok.com/" target="_blank" rel="noreferrer" class="social-link tiktok">
             <span>🎵</span>
@@ -56,31 +65,31 @@
           </a>
           <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" class="social-link linkedin">
             <span>🔗</span>
-            <span>LinkedIn</span>
+            <span data-i18n="socialLinkedIn">LinkedIn</span>
           </a>
         </div>
       </div>
       <div class="form-panel box">
-        <div class="section-title">SEND A MESSAGE</div>
-        <p class="form-copy">Enter your name, email, and message below. Submit and your message will be routed through the default mail client.</p>
+        <div class="section-title" data-i18n="messageTitle">SEND A MESSAGE</div>
+        <p class="form-copy" data-i18n="formCopy">Enter your name, email, and message below. Submit and your message will be routed through the default mail client.</p>
         <form action="mailto:your-email@example.com" method="post" enctype="text/plain">
           <label>
-            <span>Name</span>
-            <input type="text" name="Name" placeholder="Your name" required />
+            <span data-i18n="labelName">Name</span>
+            <input type="text" name="Name" data-i18n-placeholder="placeholderName" placeholder="Your name" required />
           </label>
           <label>
-            <span>Email</span>
-            <input type="email" name="Email" placeholder="you@example.com" required />
+            <span data-i18n="labelEmail">Email</span>
+            <input type="email" name="Email" data-i18n-placeholder="placeholderEmail" placeholder="you@example.com" required />
           </label>
           <label>
-            <span>Subject</span>
-            <input type="text" name="Subject" placeholder="Project / inquiry" required />
+            <span data-i18n="labelSubject">Subject</span>
+            <input type="text" name="Subject" data-i18n-placeholder="placeholderSubject" placeholder="Project / inquiry" required />
           </label>
           <label>
-            <span>Message</span>
-            <textarea name="Message" placeholder="Write your message here..." rows="6" required></textarea>
+            <span data-i18n="labelMessage">Message</span>
+            <textarea name="Message" data-i18n-placeholder="placeholderMessage" placeholder="Write your message here..." rows="6" required></textarea>
           </label>
-          <button type="submit" class="submit-button">SEND MESSAGE</button>
+          <button type="submit" class="submit-button" data-i18n="buttonText">SEND MESSAGE</button>
         </form>
       </div>
     </section>

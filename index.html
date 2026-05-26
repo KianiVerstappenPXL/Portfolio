@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>PORTFOLIO // SYS_INIT</title>
+  <title data-i18n="pageTitle">PORTFOLIO // SYS_INIT</title>
   <link rel="stylesheet" href="index.css" />
   <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Rajdhani:wght@300;500;700&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet"/>
 </head>
@@ -16,26 +16,118 @@
 
   <div class="container">
     <header>
-      <div class="logo">PORT<span>_</span>FOLIO<span>.EXE</span></div>
-      <div class="sys-status">
-        <span class="dot"></span>
-        SYSTEM ONLINE // NODE_01
+      <a href="index.html" class="logo">PORT<span>_</span>FOLIO<span>.EXE</span></a>
+      <nav class="top-nav">
+        <a href="index.html">HOME</a>
+        <a href="projects.html">PROJECTS</a>
+        <a href="about.html">ABOUT</a>
+        <a href="skills.html">SKILLS</a>
+        <a href="contact.html">CONTACT</a>
+        <a href="wpl2.html">WPL2</a>
+      </nav>
+      <div class="header-right">
+        <div class="sys-status" data-i18n="sysStatus">
+          <span class="dot"></span>
+          SYSTEM ONLINE // NODE_01
+        </div>
+        <button id="lang-toggle" class="lang-toggle">EN / NL</button>
       </div>
     </header>
 
     <section class="hero">
-      <div class="boot-line">&gt;&gt; BOOT SEQUENCE COMPLETE // WELCOME, VISITOR_</div>
-      <div class="hero-eyebrow">// Creative Developer &amp; Designer</div>
+      <div class="boot-line" data-i18n="bootLine">&gt;&gt; BOOT SEQUENCE COMPLETE // WELCOME, VISITOR_</div>
+      <div class="hero-eyebrow" data-i18n="heroEyebrow">// Creative Developer &amp; Designer</div>
       <h1 class="hero-title">
         <span class="glitch" data-text="YOUR">Kiani</span><br>
         Verstappen<br>
         <span class="hero-body"></span>
       </h1>
-      <p class="hero-sub">BUILDING DIGITAL REALITIES</p>
-      <p class="hero-desc">
+      <p class="hero-sub" data-i18n="heroSub">BUILDING DIGITAL REALITIES</p>
+      <p class="hero-desc" data-i18n="heroDesc">
         Crafting experiences at the intersection of code and design. 
         Systems architect. Visual disruptor. Based in the grid.
       </p>
+      <div class="hero-actions">
+        <a href="projects.html" class="cta-button">View Projects</a>
+        <a href="about.html" class="secondary-button">Learn more about me</a>
+      </div>
+    </section>
+
+    <section class="featured-section">
+      <div class="section-header">
+        <div class="section-number">// 01</div>
+        <div>
+          <h2>Featured Projects</h2>
+          <p>Hand-picked work with fast access to the projects page for case details.</p>
+        </div>
+      </div>
+      <div class="featured-grid">
+        <a href="projects.html" class="feature-card">
+          <div class="feature-image">PROJECT 1</div>
+          <div class="feature-content">
+            <div class="feature-tag">Brand System</div>
+            <h3>Interface Redesign</h3>
+            <p>Modern cyber branding with responsive system components and polished UI flows.</p>
+          </div>
+        </a>
+        <a href="projects.html" class="feature-card">
+          <div class="feature-image">PROJECT 2</div>
+          <div class="feature-content">
+            <div class="feature-tag">Web Platform</div>
+            <h3>Responsive Dashboard</h3>
+            <p>Data-driven UI with strong visual hierarchy and immersive motion-ready design.</p>
+          </div>
+        </a>
+        <a href="projects.html" class="feature-card">
+          <div class="feature-image">PROJECT 3</div>
+          <div class="feature-content">
+            <div class="feature-tag">Experience</div>
+            <h3>Marketing System</h3>
+            <p>Clean and engaging layouts designed for content, conversion, and brand growth.</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="preview-row">
+      <article class="preview-card about-preview">
+        <div class="preview-title">About Preview</div>
+        <p>Quick intro to my process, background, and design vision before you dive into the full profile.</p>
+        <div class="preview-avatar">K</div>
+        <a href="about.html" class="preview-button">Learn more about me</a>
+      </article>
+      <article class="preview-card wpl-preview">
+        <div class="preview-title">WPL Work</div>
+        <p>Case study for WPL2 with documentation, process, and final reflection.</p>
+        <div class="wpl-links">
+          <a href="wpl2.html">WPL2</a>
+        </div>
+        <a href="wpl2.html" class="preview-button">View WPL Work</a>
+      </article>
+    </section>
+
+    <section class="extra-section">
+      <div class="section-header">
+        <div class="section-number">// 02</div>
+        <div>
+          <h2>Beyond My Work</h2>
+          <p>What I enjoy outside of design and development</p>
+        </div>
+      </div>
+      <div class="extra-grid">
+        <div class="extra-item">
+          <span>Hobbies</span>
+          <p>In my free time, I enjoy playing darts and working on personal projects. I also like learning new skills and continuously improving myself, both creatively and technically.</p>
+        </div>
+        <div class="extra-item">
+          <span>Interests</span>
+          <p>I have a strong interest in anime and manga, as well as digital media and creative storytelling. I am inspired by visual styles, world-building, and character design.</p>
+        </div>
+        <div class="extra-item">
+          <span>Free Time</span>
+          <p>In my free time, I like watching anime, reading manga, and gaming. These activities help me relax and also inspire my creativity and design work.</p>
+        </div>
+      </div>
     </section>
 
     <nav class="nav-grid">
@@ -47,9 +139,9 @@
         <div class="corner corner-br"></div>
         <div class="card-index">// 01</div>
         <div class="card-icon">◈</div>
-        <div class="card-title">ABOUT_ME</div>
-        <div class="card-desc">Identity protocols. Origin story. System specs.</div>
-        <div class="card-arrow">ACCESS →</div>
+        <div class="card-title" data-i18n="aboutCardTitle">ABOUT_ME</div>
+        <div class="card-desc" data-i18n="aboutCardDesc">Identity protocols. Origin story. System specs.</div>
+        <div class="card-arrow" data-i18n="cardArrow">ACCESS →</div>
       </a>
 
       <a href="contact.html" class="nav-card accent-m">
@@ -59,9 +151,9 @@
         <div class="corner corner-br"></div>
         <div class="card-index">// 02</div>
         <div class="card-icon">⬡</div>
-        <div class="card-title">CONTACT</div>
-        <div class="card-desc">Open a transmission. Initialize connection.</div>
-        <div class="card-arrow">ACCESS →</div>
+        <div class="card-title" data-i18n="contactCardTitle">CONTACT</div>
+        <div class="card-desc" data-i18n="contactCardDesc">Open a transmission. Initialize connection.</div>
+        <div class="card-arrow" data-i18n="cardArrow">ACCESS →</div>
       </a>
 
       <a href="projects.html" class="nav-card accent-y">
@@ -71,12 +163,9 @@
         <div class="corner corner-br"></div>
         <div class="card-index">// 03</div>
         <div class="card-icon">⬟</div>
-        <div class="card-title">PROJECTS</div>
-        <div class="card-desc">
-          <span class="status-highlight">[ LOADING… ]</span><br>
-          Data incoming.
-        </div>
-        <div class="card-arrow">ACCESS →</div>
+        <div class="card-title" data-i18n="projectsCardTitle">PROJECTS</div>
+        <div class="card-desc" data-i18n="projectsCardDesc"><span class="status-highlight">[ LOADING… ]</span><br>Data incoming.</div>
+        <div class="card-arrow" data-i18n="cardArrow">ACCESS →</div>
       </a>
 
       <a href="skills.html" class="nav-card">
@@ -86,20 +175,24 @@
         <div class="corner corner-br"></div>
         <div class="card-index">// 04</div>
         <div class="card-icon">◇</div>
-        <div class="card-title">SKILLS</div>
-        <div class="card-desc">
-          <span class="status-highlight">[ CLASSIFIED ]</span><br>
-          Access denied.
-        </div>
-        <div class="card-arrow">ACCESS →</div>
+        <div class="card-title" data-i18n="skillsCardTitle">SKILLS</div>
+        <div class="card-desc" data-i18n="skillsCardDesc"><span class="status-highlight">[ CLASSIFIED ]</span><br>Access denied.</div>
+        <div class="card-arrow" data-i18n="cardArrow">ACCESS →</div>
       </a>
 
     </nav>
 
-    <!-- Footer -->
+    
     <footer>
-      <span class="typewriter" id="footer-text">SCANNING NETWORK...</span>
-      <span>v2.0.77 // 2026</span>
+      <div class="footer-left">
+        <div class="typewriter" id="footer-text">SCANNING NETWORK...</div>
+        <div class="footer-tagline">Reach out for collaboration, case studies, or creative systems work.</div>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:kianiiverstappene@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/kiani-verstappen" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a href="https://github.com/KianiVerstappenPXL" target="_blank" rel="noreferrer">GitHub</a>
+      </div>
     </footer>
   </div>
   <script src="main.js"></script>

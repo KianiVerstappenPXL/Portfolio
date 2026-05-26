@@ -123,9 +123,20 @@ header {
   letter-spacing: .15em;
   color: var(--cyan);
   text-shadow: var(--glow-c);
+  text-decoration: none;
+  display: inline-block;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+.logo:hover {
+  color: var(--magenta);
+  text-shadow: var(--glow-m);
 }
 .logo span { color: var(--magenta); text-shadow: var(--glow-m); }
 
+.header-right {
+  display: flex; align-items: center; gap: 20px;
+}
 .sys-status {
   font-size: .68rem; letter-spacing: .1em;
   color: rgba(0,245,255,0.5);
@@ -139,6 +150,25 @@ header {
   animation: blink 1.4s step-start infinite;
 }
 @keyframes blink { 50% { opacity: 0; } }
+
+.lang-toggle {
+  background: transparent;
+  border: 1px solid var(--cyan);
+  color: var(--cyan);
+  padding: 6px 12px;
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-shadow: var(--glow-c);
+}
+.lang-toggle:hover {
+  background: rgba(0, 245, 255, 0.1);
+  border-color: var(--magenta);
+  color: var(--magenta);
+  text-shadow: var(--glow-m);
+}
 
 .hero {
   display: flex; flex-direction: column; justify-content: center; align-items: flex-start;
@@ -376,3 +406,15 @@ footer {
   .hero { padding-top: 40px; }
   .hero-title { font-size: 3.6rem; }
 }
+
+.top-nav {
+      display: flex; gap: 18px; align-items: center;
+      font-size: .78rem; letter-spacing: .18em;
+      text-transform: uppercase;
+    }
+    .top-nav a {
+      color: rgba(0,245,255,0.75);
+      text-decoration: none;
+      transition: color .2s;
+    }
+    .top-nav a:hover { color: var(--cyan); }
