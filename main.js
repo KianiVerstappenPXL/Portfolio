@@ -152,8 +152,8 @@ const translations = {
       heroEyebrow: '// Work Portfolio & Case Studies',
       heroSub: 'WORK IN PROGRESS AND LIVE SYSTEMS',
       heroDesc: 'A collection of digital systems, interfaces, and design experiences built with precision. Each project represents a unique challenge solved through code, creativity, and strategic thinking.',
-      project1Title: 'Portfolio Website Redesign',
-      project1Desc: 'A cyberpunk-themed portfolio platform with custom cursor tracking, glitch effects, and responsive grid layouts. Built with vanilla JavaScript for performance.',
+      project1Title: 'Virtual Figma CV',
+      project1Desc: 'A modern take on a résumé, this virtual CV was designed entirely in Figma.\nI used animations and interactive components to transform a static document into a dynamic experience.',
       project2Title: 'Brand Identity System',
       project2Desc: 'Comprehensive design system with typography scales, color palettes, and component standards for a tech-forward startup. Ensures consistency across all digital touchpoints.',
       project3Title: 'Interactive Dashboard UI',
@@ -350,8 +350,8 @@ const translations = {
       heroEyebrow: '// Werkportfolio & Case Studies',
       heroSub: 'WERK IN UITVOERING EN LIVE SYSTEMEN',
       heroDesc: 'Een verzameling digitale systemen, interfaces en ontwerpbelevingen gebouwd met precisie. Elk project vertegenwoordigt een unieke uitdaging opgelost met code, creativiteit en strategisch denken.',
-      project1Title: 'Portfolio Website Redesign',
-      project1Desc: 'Cyberpunk-portfolioplatform met aangepaste cursortracking, glitch-effecten en responsieve rasterindelingen. Gebouwd met vanilla JavaScript voor snelheid.',
+      project1Title: 'Virtual Figma CV',
+      project1Desc: 'A modern take on a résumé, this virtual CV was designed entirely in Figma.\nI used animations and interactive components to transform a static document into a dynamic experience.',
       project2Title: 'Brand Identity System',
       project2Desc: 'Uitgebreid ontwerpsysteem met typografieschalen, kleurpaletten en componentstandaarden voor een toekomstgerichte startup. Zorgt voor consistentie in alle digitale contactpunten.',
       project3Title: 'Interactive Dashboard UI',
@@ -497,4 +497,87 @@ document.addEventListener('DOMContentLoaded', function() {
 document.addEventListener('mousemove', updateCursor);
 setInterval(cycleFooter, 3000);
 setInterval(randomGlitch, 500);
+
+const projectModalOverlay = document.getElementById('project-modal-overlay');
+const projectModal = document.querySelector('.project-modal');
+const projectModalMedia = document.getElementById('project-modal-media');
+const projectModalTitle = document.getElementById('project-modal-title');
+const projectModalDescription = document.getElementById('project-modal-description');
+const projectModalClose = document.getElementById('project-modal-close');
+const projectCards = document.querySelectorAll('.project-card');
+const pageBody = document.body;
+
+function buildProjectMedia(card) {
+  const source = card.querySelector('.project-image');
+  if (!source) return null;
+  const clone = source.cloneNode(true);
+  const video = clone.querySelector('video');
+  if (video) {
+    video.controls = true;
+    video.autoplay = true;
+    video.playsInline = true;
+    video.muted = true;
+  }
+  return clone;
+}
+
+function setProjectModalContent(card) {
+  if (!projectModalMedia || !projectModalTitle || !projectModalDescription) return;
+  projectModalMedia.innerHTML = '';
+  const mediaClone = buildProjectMedia(card);
+  if (mediaClone) {
+    mediaClone.classList.add('project-modal-media-inner');
+    projectModalMedia.appendChild(mediaClone);
+  }
+
+  const titleText = card.dataset.modalTitle || card.querySelector('h3')?.textContent.trim() || 'PROJECT DETAILS';
+  const descriptionText = card.dataset.modalDescription || card.querySelector('.project-desc')?.textContent.trim() || 'This area will contain project copy and notes.';
+  projectModalTitle.textContent = titleText;
+  projectModalDescription.textContent = descriptionText;
+}
+
+function openProjectModal(card) {
+  if (!projectModalOverlay || !projectModal) return;
+  setProjectModalContent(card);
+  projectModalOverlay.classList.add('is-open');
+  pageBody.classList.add('modal-open');
+  window.requestAnimationFrame(() => projectModal.classList.add('open'));
+}
+
+function closeProjectModal() {
+  if (!projectModalOverlay || !projectModal) return;
+  projectModal.classList.remove('open');
+  projectModalOverlay.classList.remove('is-open');
+  pageBody.classList.remove('modal-open');
+}
+
+function handleOverlayClick(event) {
+  if (event.target === projectModalOverlay) {
+    closeProjectModal();
+  }
+}
+
+function handleEscapeKey(event) {
+  if (event.key === 'Escape' && projectModalOverlay?.classList.contains('is-open')) {
+    closeProjectModal();
+  }
+}
+
+projectCards.forEach(card => {
+  card.addEventListener('click', event => {
+    if (event.target.closest('a')) return;
+    openProjectModal(card);
+  });
+
+  card.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', event => {
+      event.preventDefault();
+      openProjectModal(card);
+    });
+  });
+});
+
+projectModalClose?.addEventListener('click', closeProjectModal);
+projectModalOverlay?.addEventListener('click', handleOverlayClick);
+document.addEventListener('keydown', handleEscapeKey);
 

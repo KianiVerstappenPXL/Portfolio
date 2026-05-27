@@ -105,6 +105,7 @@ body::after {
   position: relative; z-index: 10;
   min-height: 100vh;
   display: flex; flex-direction: column;
+  animation: fade-in .5s ease both;
 }
 
 header {

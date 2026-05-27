@@ -51,11 +51,12 @@
           <span class="status-badge" data-i18n="statusLive">LIVE</span>
         </div>
         <div class="project-image">
-          <div class="placeholder">[ IMAGE ]</div>
+          <video src="videos/Data project Port.mp4" muted autoplay loop playsinline controls></video>
         </div>
         <h3 data-i18n="project1Title">Virtual Figma CV</h3>
         <p class="project-desc" data-i18n="project1Desc">
-          A cyberpunk-themed portfolio platform with custom cursor tracking, glitch effects, and responsive grid layouts. Built with vanilla JavaScript for performance.
+          A modern take on a résumé, this virtual CV was designed entirely in Figma.
+          I used animations and interactive components to transform a static document into a dynamic experience.
         </p>
         <div class="project-tags">
           <span class="tag">HTML</span>
@@ -151,6 +152,18 @@
       <span class="typewriter" id="footer-text">PROJECT DATABASE OPEN...</span>
       <span>v2.0.77 // 2026</span>
     </footer>
+  </div>
+  <div class="project-modal-overlay" id="project-modal-overlay" aria-hidden="true">
+    <div class="project-modal" role="dialog" aria-modal="true" aria-labelledby="project-modal-title">
+      <button class="project-modal-close" id="project-modal-close" aria-label="Close modal">&times;</button>
+      <div class="project-modal-media" id="project-modal-media">
+        <div class="project-modal-media-placeholder">Project media will appear here</div>
+      </div>
+      <div class="project-modal-text">
+        <h2 id="project-modal-title">PROJECT DETAILS</h2>
+        <p id="project-modal-description">Click a project box to open the same image or video here, then add your own text.</p>
+      </div>
+    </div>
   </div>
   <script src="main.js"></script>
 </body>
