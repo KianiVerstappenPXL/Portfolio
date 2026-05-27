@@ -1,12 +1,16 @@
 <!DOCTYPE html>
 <html lang="en" data-page="projects">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title data-i18n="pageTitle">PROJECTS // PORTFOLIO</title>
   <link rel="stylesheet" href="projects.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Rajdhani:wght@300;500;700&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Rajdhani:wght@300;500;700&family=Orbitron:wght@400;700;900&display=swap"
+    rel="stylesheet" />
 </head>
+
 <body>
   <div id="cursor"></div>
   <div class="bg-grid"></div>
@@ -15,14 +19,14 @@
   <div class="container">
     <header>
       <a href="index.html" class="logo">PORT<span>_</span>FOLIO<span>.EXE</span></a>
-    <nav class="top-nav">
+      <nav class="top-nav">
         <a href="index.html">HOME</a>
         <a href="projects.html">PROJECTS</a>
         <a href="about.html">ABOUT</a>
         <a href="skills.html">SKILLS</a>
         <a href="contact.html">CONTACT</a>
         <a href="wpl2.html">WPL2</a>
-    </nav>
+      </nav>
       <div class="header-right">
         <div class="sys-status" data-i18n="sysStatus">
           <span class="dot"></span>
@@ -31,6 +35,7 @@
         <button id="lang-toggle" class="lang-toggle">EN / NL</button>
       </div>
     </header>
+
     <section class="hero">
       <div class="boot-line" data-i18n="bootLine">&gt;&gt; PROJECT DATABASE LOADED // SYSTEMS ACTIVE</div>
       <div class="hero-eyebrow" data-i18n="heroEyebrow">// Work Portfolio &amp; Case Studies</div>
@@ -44,7 +49,10 @@
         Each project represents a unique challenge solved through code, creativity, and strategic thinking.
       </p>
     </section>
+
     <section class="projects-grid">
+
+      <!-- PROJECT 01 -->
       <div class="project-card box">
         <div class="project-header">
           <div class="project-title">PROJECT // 01</div>
@@ -66,17 +74,20 @@
         <a href="#" class="project-link" data-i18n="viewProject">VIEW PROJECT →</a>
       </div>
 
+      <!-- PROJECT 02 -->
       <div class="project-card box">
         <div class="project-header">
           <div class="project-title">PROJECT // 02</div>
-          <span class="status-badge" data-i18n="statusInProgress">IN PROGRESS</span>
+          <span class="status-badge" data-i18n="statusLive">LIVE</span>
         </div>
-        <div class="project-image">
-          <div class="placeholder">[ IMAGE ]</div>
+        <div class="project-image project-gallery">
+          <img src="images/Homepage.png" alt="POKR website screenshot 1" />
+          <img src="images/Dashboard teamleader - light mode.png" alt="POKR website screenshot 2" />
         </div>
-        <h3 data-i18n="project2Title">Brand Identity System</h3>
+        <h3 data-i18n="project2Title">POKR website/App</h3>
         <p class="project-desc" data-i18n="project2Desc">
-          Comprehensive design system with typography scales, color palettes, and component standards for a tech-forward startup. Ensures consistency across all digital touchpoints.
+          POKR is a web application designed to help small businesses manage and track their goals effectively.
+          This project was developed in a team of eight, including designers, web developers, and programmers.
         </p>
         <div class="project-tags">
           <span class="tag" data-i18n="tagDesign">Design</span>
@@ -86,17 +97,19 @@
         <a href="#" class="project-link" data-i18n="viewProject">VIEW PROJECT →</a>
       </div>
 
+      <!-- PROJECT 03 -->
       <div class="project-card box">
         <div class="project-header">
           <div class="project-title">PROJECT // 03</div>
           <span class="status-badge" data-i18n="statusLive">LIVE</span>
         </div>
         <div class="project-image">
-          <div class="placeholder">[ IMAGE ]</div>
+          <video src="videos/VerstappenKianiDynamicMachine.mp4" muted autoplay loop playsinline controls></video>
         </div>
-        <h3 data-i18n="project3Title">Interactive Dashboard UI</h3>
+        <h3 data-i18n="project3Title">Dynamic Machine</h3>
         <p class="project-desc" data-i18n="project3Desc">
-          Data visualization dashboard with real-time updates, interactive charts, and a clean interface. Designed for analytics and monitoring applications.
+          Data visualization dashboard with real-time updates, interactive charts, and a clean interface.
+          Designed for analytics and monitoring applications.
         </p>
         <div class="project-tags">
           <span class="tag" data-i18n="tagUX">UI/UX</span>
@@ -106,17 +119,25 @@
         <a href="#" class="project-link" data-i18n="viewProject">VIEW PROJECT →</a>
       </div>
 
+      <!-- PROJECT 04 -->
       <div class="project-card box">
         <div class="project-header">
           <div class="project-title">PROJECT // 04</div>
           <span class="status-badge" data-i18n="statusLive">LIVE</span>
         </div>
-        <div class="project-image">
-          <div class="placeholder">[ IMAGE ]</div>
+        <div class="project-image project-carousel">
+          <div class="carousel-track">
+            <img src="images/Screenshot_1.png" alt="Milka Rebranding screenshot 1" />
+            <img src="images/Screenshot_2.png" alt="Milka Rebranding screenshot 2" />
+            <img src="images/Screenshot_3.png" alt="Milka Rebranding screenshot 3" />
+            <img src="images/Screenshot_4.png" alt="Milka Rebranding screenshot 4" />
+          </div>
         </div>
-        <h3 data-i18n="project4Title">E-Commerce Platform</h3>
+        <h3 data-i18n="project4Title">Milka Rebranding</h3>
         <p class="project-desc" data-i18n="project4Desc">
-          Full-featured online store with product catalogs, shopping cart functionality, and payment integration. Optimized for conversion and user experience.
+          This Milka rebranding project explores a fresh and modern interpretation of the brand's visual identity.
+          Inspired by Milka's soft and recognizable character, I focused on simplifying shapes, refining typography,
+          and creating a clean, cohesive look.
         </p>
         <div class="project-tags">
           <span class="tag" data-i18n="tagWebDev">Web Dev</span>
@@ -126,17 +147,22 @@
         <a href="#" class="project-link" data-i18n="viewProject">VIEW PROJECT →</a>
       </div>
 
+      <!-- PROJECT 05 -->
       <div class="project-card box">
         <div class="project-header">
           <div class="project-title">PROJECT // 05</div>
           <span class="status-badge" data-i18n="statusInProgress">IN PROGRESS</span>
         </div>
         <div class="project-image">
-          <div class="placeholder">[ IMAGE ]</div>
+          <div class="project-image project-gallery">
+          <img src="images/Homepage (Kiani).png" alt="POKR website screenshot 1" />
+          <img src="images/Gebruiker logt in.png" alt="POKR website screenshot 2" />
         </div>
-        <h3 data-i18n="project5Title">Mobile App Prototype</h3>
+        </div>
+        <h3 data-i18n="project5Title">Flowtik Saas-Platform</h3>
         <p class="project-desc" data-i18n="project5Desc">
-          Cross-platform mobile application prototype with intuitive navigation and modern design patterns. Ready for developer handoff and implementation.
+          Flowtik is a modern customer support and ticketing system developed in collaboration with two teammates. It streamlines communication between businesses and their customers by organizing requests into clear, manageable tickets.
+          Ready for developer handoff and implementation.
         </p>
         <div class="project-tags">
           <span class="tag" data-i18n="tagMobile">Mobile</span>
@@ -146,13 +172,14 @@
         <a href="#" class="project-link" data-i18n="viewProject">VIEW PROJECT →</a>
       </div>
 
-
     </section>
+
     <footer>
       <span class="typewriter" id="footer-text">PROJECT DATABASE OPEN...</span>
       <span>v2.0.77 // 2026</span>
     </footer>
   </div>
+
   <div class="project-modal-overlay" id="project-modal-overlay" aria-hidden="true">
     <div class="project-modal" role="dialog" aria-modal="true" aria-labelledby="project-modal-title">
       <button class="project-modal-close" id="project-modal-close" aria-label="Close modal">&times;</button>
@@ -161,10 +188,13 @@
       </div>
       <div class="project-modal-text">
         <h2 id="project-modal-title">PROJECT DETAILS</h2>
-        <p id="project-modal-description">Click a project box to open the same image or video here, then add your own text.</p>
+        <p id="project-modal-description">Click a project box to open the same image or video here, then add your own
+          text.</p>
       </div>
     </div>
   </div>
+
   <script src="main.js"></script>
 </body>
+
 </html>
