@@ -5,6 +5,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title data-i18n="pageTitle">ABOUT_ME // PORTFOLIO</title>
+  <link rel="stylesheet" href="base.css" />
   <link rel="stylesheet" href="about.css" />
   <link rel="stylesheet" href="responsive.css" />
   <link
@@ -84,6 +85,7 @@
         <div class="section-title" data-i18n="messageTitle">SEND A MESSAGE</div>
         <p class="form-copy" data-i18n="formCopy">Enter your name, email, and message below. Submit and your message
           will be routed through the default mail client.</p>
+        <div class="form-status"><span class="dot"></span> PROTOCOL ACTIVE // AWAITING INPUT</div>
         <form action="mailto:your-email@example.com" method="post" enctype="text/plain">
           <label>
             <span data-i18n="labelName">Name</span>
@@ -91,18 +93,15 @@
           </label>
           <label>
             <span data-i18n="labelEmail">Email</span>
-            <input type="email" name="Email" data-i18n-placeholder="placeholderEmail" placeholder="you@example.com"
-              required />
+            <input type="email" name="Email" data-i18n-placeholder="placeholderEmail" placeholder="you@example.com" required />
           </label>
           <label>
             <span data-i18n="labelSubject">Subject</span>
-            <input type="text" name="Subject" data-i18n-placeholder="placeholderSubject" placeholder="Project / inquiry"
-              required />
+            <input type="text" name="Subject" data-i18n-placeholder="placeholderSubject" placeholder="Project / inquiry" required />
           </label>
           <label>
             <span data-i18n="labelMessage">Message</span>
-            <textarea name="Message" data-i18n-placeholder="placeholderMessage" placeholder="Write your message here..."
-              rows="6" required></textarea>
+            <textarea name="Message" data-i18n-placeholder="placeholderMessage" placeholder="Write your message here..." rows="6" required></textarea>
           </label>
           <button type="submit" class="submit-button" data-i18n="buttonText">SEND MESSAGE</button>
         </form>

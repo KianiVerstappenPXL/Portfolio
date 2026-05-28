@@ -4,7 +4,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CONTACT // PORTFOLIO</title>
+  <title data-i18n="pageTitle">CONTACT // PORTFOLIO</title>
+  <link rel="stylesheet" href="base.css" />
   <link rel="stylesheet" href="contact.css" />
   <link rel="stylesheet" href="responsive.css" />
   <link
@@ -80,6 +81,7 @@
         <div class="section-title" data-i18n="messageTitle">SEND A MESSAGE</div>
         <p class="form-copy" data-i18n="formCopy">Fill out your name, email, and a short project summary below. I'll
           reply with availability, scope, and next steps.</p>
+        <div class="form-status"><span class="dot"></span> PROTOCOL ACTIVE // AWAITING INPUT</div>
         <form action="mailto:hello@yourdomain.com" method="post" enctype="text/plain">
           <label>
             <span data-i18n="labelName">Name</span>
@@ -87,18 +89,15 @@
           </label>
           <label>
             <span data-i18n="labelEmail">Email</span>
-            <input type="email" name="Email" data-i18n-placeholder="placeholderEmail" placeholder="you@example.com"
-              required />
+            <input type="email" name="Email" data-i18n-placeholder="placeholderEmail" placeholder="you@example.com" required />
           </label>
           <label>
             <span data-i18n="labelSubject">Project / Inquiry</span>
-            <input type="text" name="Subject" data-i18n-placeholder="placeholderSubject"
-              placeholder="Project type or question" required />
+            <input type="text" name="Subject" data-i18n-placeholder="placeholderSubject" placeholder="Project type or question" required />
           </label>
           <label>
             <span data-i18n="labelMessage">Message</span>
-            <textarea name="Message" data-i18n-placeholder="placeholderMessage"
-              placeholder="Tell me about your idea, timeline, and goals..." rows="6" required></textarea>
+            <textarea name="Message" data-i18n-placeholder="placeholderMessage" placeholder="Tell me about your idea, timeline, and goals..." rows="6" required></textarea>
           </label>
           <button type="submit" class="submit-button" data-i18n="buttonText">SEND MESSAGE</button>
         </form>
