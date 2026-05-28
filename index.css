@@ -719,6 +719,17 @@
   font-size: .83rem;
 }
 
+.extra-img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: center;
+  border: 1px dashed rgba(0, 245, 255, 0.2);
+  border-radius: 2px;
+  margin-bottom: 14px;
+  display: block;
+}
+
 /* ── Footer extras (index-only) ── */
 .footer-left {
   display: flex;

@@ -160,6 +160,11 @@ body::after {
  
 /* ── Header ─────────────────────────────────────────────────── */
 header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -168,6 +173,10 @@ header {
   background: rgba(2, 8, 16, 0.8);
   backdrop-filter: blur(10px);
   animation: slide-down .6s ease both;
+}
+
+body {
+  padding-top: 73px;
 }
  
 @keyframes slide-down {
@@ -429,6 +438,7 @@ footer {
   position: relative;
   z-index: 10;
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
   padding: 12px 40px;
@@ -443,4 +453,14 @@ footer {
 .typewriter::after {
   content: '▋';
   animation: blink .7s step-start infinite;
+}
+
+.footer-copyright {
+  font-size: .6rem;
+  letter-spacing: .1em;
+  color: rgba(0, 245, 255, 0.25);
+  text-align: center;
+  width: 100%;
+  margin-top: 4px;
+  order: 99;
 }
