@@ -301,7 +301,6 @@
    box-shadow: var(--glow-c);
    background: rgba(0, 245, 255, 0.06);
    justify-self: end;
-   margin-right: 200px;
    align-self: center;
    margin-top: 20px;
  }
