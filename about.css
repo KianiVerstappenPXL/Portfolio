@@ -18,6 +18,74 @@
   margin-bottom: 18px;
 }
 
+/* ── Hero with image ── */
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 2.1fr) minmax(260px, 400px);
+  gap: 60px;
+  align-items: center;
+}
+
+.hero-text {
+  min-width: 0;
+}
+
+/* ── Profile image (mirrors home page hero-photo, full picture) ── */
+.profile-img-wrap {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+  overflow: hidden;
+  border: 2px solid var(--cyan);
+  border-radius: 22px;
+  box-shadow: var(--glow-c);
+  background: rgba(0, 245, 255, 0.06);
+  justify-self: end;
+  align-self: center;
+}
+
+.profile-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.profile-img-wrap::before,
+.profile-img-wrap::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: url('images/me2.jpg') top center / cover no-repeat;
+  opacity: 0;
+}
+
+.profile-img-wrap::before {
+  clip-path: polygon(0 0, 100% 0, 100% 30%, 0 30%);
+  animation: glitch-about-top 4s infinite;
+  box-shadow: 0 0 18px rgba(255, 0, 110, 0.3);
+}
+
+.profile-img-wrap::after {
+  clip-path: polygon(0 70%, 100% 70%, 100% 100%, 0 100%);
+  animation: glitch-about-bot 4s infinite;
+  box-shadow: 0 0 18px rgba(255, 214, 0, 0.25);
+}
+
+@keyframes glitch-about-top {
+  0%, 90%, 100% { transform: translate(0); opacity: 0; }
+  92%           { transform: translate(-4px, -3px); opacity: 1; }
+  94%           { transform: translate(4px, 2px);   opacity: 1; }
+  96%           { transform: translate(0);           opacity: 0; }
+}
+
+@keyframes glitch-about-bot {
+  0%, 90%, 100% { transform: translate(0); opacity: 0; }
+  91%           { transform: translate(4px, 2px);   opacity: 1; }
+  93%           { transform: translate(-4px, -2px); opacity: 1; }
+  95%           { transform: translate(0);           opacity: 0; }
+}
+
 /* ── Social links ── */
 .social-links {
   display: flex;
@@ -172,6 +240,13 @@ textarea {
 
   .hero {
     padding-top: 40px;
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .profile-img-wrap {
+    max-width: 260px;
+    justify-self: center;
   }
 
   .hero-title {
